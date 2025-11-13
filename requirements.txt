@@ -1,0 +1,5 @@
+pytextnow>=1.2.0
+click>=8.1.0
+cryptography>=41.0.0
+python-dotenv>=1.0.0
+colorama>=0.4.6
