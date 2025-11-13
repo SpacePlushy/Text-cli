@@ -1,0 +1,5 @@
+include README.md
+include SECURITY.md
+include LICENSE
+include requirements.txt
+include config.example.json

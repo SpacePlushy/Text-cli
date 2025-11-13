@@ -1,0 +1,5 @@
+# Core dependencies
+pytextnow>=1.0.0
+
+# Python 3.8+ compatibility
+typing-extensions>=4.0.0; python_version < '3.10'

@@ -1,0 +1,32 @@
+{
+  "credentials": {
+    "username": "your_textnow_username",
+    "password": "base64_encoded_password_or_use_env_vars"
+  },
+  "numbers": {
+    "default": "+14805551234",
+    "list": [
+      {
+        "number": "+14805551234",
+        "alias": "main",
+        "created": "2025-01-15T10:30:00",
+        "last_used": "2025-01-20T15:45:00"
+      },
+      {
+        "number": "+16025555678",
+        "alias": "work",
+        "created": "2025-01-18T09:00:00",
+        "last_used": "2025-01-19T14:20:00"
+      }
+    ]
+  },
+  "settings": {
+    "retry_attempts": 3,
+    "timeout": 30,
+    "confirm_number_removal": true
+  },
+  "behavior": {
+    "confirm_send": false,
+    "show_timestamps": true
+  }
+}
